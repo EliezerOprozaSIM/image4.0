@@ -6,7 +6,11 @@ export default function Home() {
     <div>
       <main>
         <h1>BINARIO GORDON</h1>
-        <PrimeiroComponente/>
+        <PrimeiroComponente mensagem="Clica no botão ali vai, vai ser legal."/>
+        <PrimeiroComponente mensagem="Este é o segundo componente." mensagemBotao="👽👽🍄🍄(｡ ●ω●｡)" />
+
+
+
       </main>
     </div>
   );
